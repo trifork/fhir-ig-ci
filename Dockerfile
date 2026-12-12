@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM alpine:3.24
+FROM alpine:3.25
 
 ARG TARGETPLATFORM
 ARG TARGETARCH
